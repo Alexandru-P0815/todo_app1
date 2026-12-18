@@ -25,7 +25,7 @@ Le lien du vercel: https://vercel.com/acme-229a1/todo_app
 - Modifier le DOM sans utiliser innerHTML
 - Mettre un seul écouteur sur la liste
 - Utiliser Git Bash
-- Utiliser des try catch en JavaScript
+- Utiliser des try / catch en JavaScript
 
 ## Auteur
 
