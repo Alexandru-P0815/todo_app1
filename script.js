@@ -131,7 +131,7 @@ list.addEventListener("change", (event) => {
   if (event.target.type === "checkbox") {
     event.target.closest("li").classList.toggle("completed", event.target.checked);
     updateCounter();
-    saveTodos();  
+    saveTodos();
   }
 });
 
@@ -140,9 +140,14 @@ list.addEventListener("change", (event) => {
 function updateCounter() {
   // Nombre de tâches NON terminées :
   const remaining = list.querySelectorAll("li:not(.completed)").length;
-
+  
   // TODO : écris le texte dans `counter` (textContent).
   //        Utilise "tâche restante" quand remaining vaut 0 ou 1, "tâches restantes" sinon.
+  if (remaining === 0 || remaining === 1) {
+    counter.textContent = `${remaining} tâche restante`;
+  } else {
+    counter.textContent = `${remaining} tâches restantes`;
+  }
 }
 
 // ---------- Étape 7 : Supprimer les tâches terminées (structure fournie) ----------
