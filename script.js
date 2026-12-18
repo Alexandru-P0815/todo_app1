@@ -117,7 +117,7 @@ list.addEventListener("click", (event) => {
   //   1. supprime son <li> parent  ->  event.target.closest("li").remove()
   //   2. updateCounter() et saveTodos()
   if (event.target.classList.contains("delete-btn")) {
-    event.target.closet("li").remove();
+    event.target.closest("li").remove();
     updateCounter();
     saveTodos();
   }
