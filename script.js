@@ -140,7 +140,7 @@ list.addEventListener("change", (event) => {
 function updateCounter() {
   // Nombre de tâches NON terminées :
   const remaining = list.querySelectorAll("li:not(.completed)").length;
-  
+
   // TODO : écris le texte dans `counter` (textContent).
   //        Utilise "tâche restante" quand remaining vaut 0 ou 1, "tâches restantes" sinon.
   if (remaining === 0 || remaining === 1) {
@@ -154,7 +154,11 @@ function updateCounter() {
 clearBtn.addEventListener("click", () => {
   // TODO : sélectionne tous les li.completed (querySelectorAll) et supprime-les un par un
   //        (forEach + remove())
+  list.querySelectorAll("li.completed").forEach((li) => li.remove());
+
   // TODO : updateCounter() et saveTodos()
+  updateCounter();
+  saveTodos();
 });
 
 // ---------- Étape 8 : localStorage (OBLIGATOIRE) ----------
