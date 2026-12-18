@@ -4,7 +4,7 @@ Un site de liste de tâche codée en JavaScript où on peut ajouter des tâches,
 
 ## Lien des dépôts
 
-Le lien du GitHub: https://github.com/Alexandru-P0815/todo_app1
+Le lien du GitHub: https://github.com/Alexandru-P0815/todo_app1/tree/main
 Le lien du vercel: https://vercel.com/acme-229a1/todo_app
 
 ## Ce que ca fait
